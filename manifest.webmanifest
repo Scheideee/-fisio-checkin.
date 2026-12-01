@@ -1,0 +1,18 @@
+{
+  "name": "KINEVO — Gestão Fisioterapêutica",
+  "short_name": "KINEVO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F8FA",
+  "theme_color": "#285A73",
+  "description": "Agenda, pacientes, prontuários, avaliações, exercícios e financeiro para fisioterapeutas.",
+  "icons": [
+    {
+      "src": "kinevo-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
